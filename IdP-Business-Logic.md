@@ -1,4 +1,4 @@
-There are several ways to limit which **IdP's** can be used for authentication by a certain **SP**.  (These are provided by `Utils.php::isIdpValidForSp`)
+There are several ways to limit which **IdP's** can be used for authentication by a certain **SP**.  (These are provided by `Utils.php::isIdpValidForSp` which is called by the `DiscoUtils.php::getIdpsForSp` method.)
 
 1. If an **IDP's** entry in the `saml20-idp-remote.php` file includes a `'forSps'` entry (as an array), then only the **SP's** which have an **entity id** listed in that array will be permissible.
 
