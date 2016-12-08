@@ -1,0 +1,1 @@
+The `metadata.php` file includes utilities that pull in metadata from all the files named `idp-*.php` and `sp-*.php` respectively, including those in sub-folders.
