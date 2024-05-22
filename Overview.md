@@ -1,6 +1,4 @@
-This project includes utilities that are used by ...
-* [sildisco](https://github.com/silinternational/simplesamlphp-module-sildisco) and
-* [ssp-base](https://github.com/silinternational/ssp-base)
+This project includes utilities that are used by [ssp-base](https://github.com/silinternational/ssp-base)
 
 It provides business logic that determines which simplesamlphp Identity Providers can be used for authentication by a certain SP.
 
